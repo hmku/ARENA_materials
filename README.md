@@ -6,7 +6,7 @@
 | [2.1 Intro to RL](<chapter2_rl/exercises/part1_intro_to_rl/2.1_Intro_to_RL_exercises.ipynb>) | 0 / 11 | not started |
 | [2.2.1 DQN](<chapter2_rl/exercises/part21_dqn/2.2.1_DQN_exercises.ipynb>) | 0 / 5 | not started |
 | [2.2.2 VPG](<chapter2_rl/exercises/part22_vpg/2.2.2_VPG_exercises.ipynb>) | 9 / 9 | ✅ done |
-| [2.3 PPO](<chapter2_rl/exercises/part3_ppo/2.3_PPO_exercises.ipynb>) | 0 / 14 | not started |
+| [2.3 PPO](<chapter2_rl/exercises/part3_ppo/2.3_PPO_exercises.ipynb>) | 1 / 14 | in progress |
 | [2.3.2 Goal Misgeneralisation](<chapter2_rl/exercises/part32_goal_misgen/2.3.2_Goal_Misgeneralisation_exercises.ipynb>) | 0 / 8 | not started |
 | [2.4.1 RLHF](<chapter2_rl/exercises/part4_rlhf/2.4.1_RLHF_exercises.ipynb>) | 0 / 10 | not started |
 | [2.4.2 RLVR](<chapter2_rl/exercises/part42_rlvr/2.4.2_RLVR_exercises.ipynb>) | 0 / 6 | not started |
