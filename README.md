@@ -8,7 +8,7 @@
 | [2.2.2 VPG](<chapter2_rl/exercises/part22_vpg/2.2.2_VPG_exercises.ipynb>) | 9 / 9 | ✅ done |
 | [2.3 PPO](<chapter2_rl/exercises/part3_ppo/2.3_PPO_exercises.ipynb>) | 2 / 14 | in progress |
 | [2.3.2 Goal Misgeneralisation](<chapter2_rl/exercises/part32_goal_misgen/2.3.2_Goal_Misgeneralisation_exercises.ipynb>) | 0 / 8 | not started |
-| [2.4.1 RLHF](<chapter2_rl/exercises/part4_rlhf/2.4.1_RLHF_exercises.ipynb>) | 1 / 10 | in progress |
+| [2.4.1 RLHF](<chapter2_rl/exercises/part4_rlhf/2.4.1_RLHF_exercises.ipynb>) | 6 / 10 | in progress |
 | [2.4.2 RLVR](<chapter2_rl/exercises/part42_rlvr/2.4.2_RLVR_exercises.ipynb>) | 0 / 6 | not started |
 | [2.4.3 RLAIF](<chapter2_rl/exercises/part43_rlaif/2.4.3_RLAIF_exercises.ipynb>) | – | not published yet |
 | [2.4.4 Reward Models & DPO](<chapter2_rl/exercises/part44_reward_models_dpo/2.4.4_Reward_Models_&_DPO_exercises.ipynb>) | 0 / 6 | not started |
